@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+
+<title>Promoções • La Petite Douceur</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background:#f7dada;
+}
+
+/* Cabeçalho igual ao da página principal */
+header{
+    background:#f7b7b7;
+    text-align:center;
+    padding:10px 0;
+}
+header nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#6a6a6a;
+    font-weight:bold;
+    font-size:15px;
+}
+
+/* Conteúdo */
+.container{
+    width:80%;
+    margin:auto;
+}
+
+/* Título */
+h2{
+    text-align:center;
+    margin-top:40px;
+    color:#a15c5c;
+    font-size:26px;
+}
+
+/* Cards das promoções */
+.promocoes{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:10px;
+    border-radius:8px;
+    text-align:center;
+   
+}
+
+.card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+   
+}
+
+.card h3{
+    margin:10px 0 5px;
+}
+
+.card p{
+    color:#444;
+    font-size:14px;
+}
+
+.tag{
+    background:#f56b6b;
+    color:white;
+    padding:5px 12px;
+  
+    font-size:13px;
+    display:inline-block;
+    margin-top:5px;
+}
+
+.btn{
+    margin-top:10px;
+    display:inline-block;
+    padding:7px 15px;
+    background:#f7b7b7;
+    color:#5a5a5a;
+    text-decoration:none;
+  
+    font-weight:bold;
+}
+.btn:hover{
+    background:#f29b9b;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">produtos</a>
+        <a href="#">contato</a>
+        <a href="promocoes.html">promoções</a>
+        <a href="#">cadastro</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>𝒫𝓇𝑜𝓂𝑜çõ𝑒𝓈 𝒹𝒶 𝓈𝑒𝓂𝒶𝓃𝒶 </h2>
+
+    <div class="promocoes">
+
+        <div class="card">
+              <img src="img/combocafedamanha.png" height="150" width="auto" alt="Cafe da manha">
+            <h3>Combo Café da manhã</h3>
+            <p><b>R$ 12,90</b></p>
+            <br><a class="btn" href="#">Comprar</a>
+        </div>
+
+        <div class="card">
+            <img src="img/comboichigosando.png" height="150" width="auto" alt="Combo de Ichigo Sando">
+            <h3>Ichigo Sando</h3>
+            <p><b>R$ 12,90</b></p>
+            <br><a class="btn" href="#">Comprar</a>
+        </div>
+
+        <div class="card">
+              <img src="img/mochidefrutas.png" height="150" width="auto" alt="Mochi de frutas">
+            <h3>Pedaços de Mochi de frutas + creme</h3>
+            <p><b>R$ 12,50</b></p>
+            <br><a class="btn" href="#">Comprar</a>
+        </div>
+
+        <div class="card">
+              <img src="img/minipudim.png" height="150" width="auto" alt="pudim">
+            <h3>Mini Pudim</h3>
+            <p><b>R$ 2,00</b></p>
+            <br><a class="btn" href="#">Comprar</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

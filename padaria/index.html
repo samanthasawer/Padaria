@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padaria La Petite Douceur</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background:#f7dada;
+}
+
+/* ----------- Cabeçalho ----------- */
+header{
+    background:#f7b7b7;
+    text-align:center;
+    padding:10px 0;
+}
+
+header nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#6a6a6a;
+    font-weight:bold;
+    font-size:15px;
+}
+
+/* ----------- Seção principal ----------- */
+
+.container{
+    width:80%;
+    margin:auto;
+}
+
+/* imagens de categorias superiores */
+.top-images{
+    display:flex;
+    justify-content:space-between;
+    margin-top:30px;
+}
+
+.top-images img{
+    width:23%;
+    height:100px;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+/* bloco de doces + texto ao lado */
+.section{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin:40px 0;
+}
+
+.section img{
+    width:50%;
+    height:260px;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+.section .text{
+    width:45%;
+    font-size:15px;
+    line-height:22px;
+}
+
+/* ----------- títulos ----------- */
+h2{
+    text-align:center;
+    margin-top:40px;
+    color:#a15c5c;
+}
+
+/* grid categorias inferiores */
+.categorias{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    width:180px;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:120px;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+.card p{
+    font-weight:bold;
+    margin-top:5px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#">produtos</a>
+        <a href="#">contato</a>
+        
+        <a href="promocoes.html">promocões</a>
+    
+        <a href="cadastro.html">cadastro</a>
+    </nav>
+</header>
+
+
+<div class="container">
+
+    <!-- imagens superiores -->
+    <div class="top-images">
+        <img src="img/doce1.png.jpg" height="150" width="auto" alt="Cafe da manha">
+        <img src="img/doce2.png.png" height="150" width="auto" alt="Cafe da manha">
+        <img src="img/doce3.png.png" height="150" width="auto" alt="Cafe da manha">
+        <img src="img/doce4.png.png" height="150" width="auto" alt="Cafe da manha">
+    </div>
+
+    <!-- seção doces com texto -->
+    <h2>ℒ𝒶 𝒫𝑒𝓉𝒾𝓉𝑒 𝒟𝑜𝓊𝒸𝑒𝓊𝓇</h2>
+    <div class="section">
+        <img src="img/padaria.png.png" height="150" width="auto" alt="Cafe da manha">
+        <div class="text">
+            <p><strong>Fundada em 2025, a Padaria La Petite Douceur</strong> nasceu com o propósito de unir sabor e delicadeza em cada detalhe. 
+            O espaço celebra o encanto das pequenas coisas: pães artesanais, bolos fofinhos e doces feito com amor, pensado para transformar 
+            cada pausa em um momento de encanto.</p>
+        </div>
+    </div>
+
+    <!-- categorias inferiores -->
+    <h2>𝒩𝑜𝓈𝓈𝒶𝓈 𝒸𝒶𝓉𝑒𝑔𝑜𝓇𝒾𝒶𝓈</h2>
+
+    <div class="categorias">
+        <div class="card">
+            <img src="img/cafedamanha.png" height="150" width="auto" alt="Cafe da manha">
+            <p>café da manhã</p>
+        </div>
+        <div class="card">
+            <img src="img/doces.png.png" height="150" width="auto" alt="Cafe da manha">
+            <p>doces</p>
+        </div>
+        <div class="card">
+            <img src="img/bebidasquentes.png.png" height="150" width="auto" alt="Cafe da manha">
+            <p>bebidas quentes</p>
+        </div>
+        <div class="card">
+            <img src="img/bebidasgeladas.png.png" height="150" width="auto" alt="Cafe da manha">
+            <p>bebidas frias</p>
+        </div>
+        <div class="card">
+            <img src="img/paes.png.png" height="150" width="auto" alt="Cafe da manha">
+            <p>pães</p>
+        </div>
+        <div class="card">
+            <img src="img/salgados.png.png" height="150" width="auto" alt="Cafe da manha">
+            <p>salgados</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
